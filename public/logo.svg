@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 48">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#234876"/>
+      <stop offset="100%" style="stop-color:#1a365d"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Icon container -->
+  <rect x="0" y="4" width="40" height="40" rx="8" fill="url(#logoGrad)"/>
+  
+  <!-- Aircraft icon -->
+  <g transform="translate(5, 12)">
+    <path d="M2 8.5C2 8.5 4 8 7 8L18 8C20 8 22 8.5 23 9C23 9 22 10 18 10L7 10C4 10 2 9.5 2 8.5Z" fill="white"/>
+    <path d="M3 8.5L3 5L5.5 7.5L5.5 8.5Z" fill="white"/>
+    <path d="M9 8L14 3L16 3L12.5 8Z" fill="white"/>
+    <path d="M9 10L14 15L16 15L12.5 10Z" fill="white"/>
+    <circle cx="11" cy="5.5" r="0.8" fill="#60a5fa"/>
+    <circle cx="11" cy="12.5" r="0.8" fill="#60a5fa"/>
+  </g>
+  
+  <!-- Text: Airliner -->
+  <text x="52" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="400" fill="#1a365d">Airliner</text>
+  
+  <!-- Text: Watch -->
+  <text x="160" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="400" fill="#3b82f6">Watch</text>
+</svg>

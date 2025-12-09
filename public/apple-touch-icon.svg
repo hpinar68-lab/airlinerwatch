@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="appleBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d5a8a"/>
+      <stop offset="100%" style="stop-color:#1a365d"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="180" height="180" rx="40" fill="url(#appleBg)"/>
+  
+  <!-- Aircraft icon - centered and larger -->
+  <g transform="translate(25, 45)">
+    <!-- Fuselage -->
+    <path d="M10 47C10 47 20 45 35 45L100 45C110 45 120 47 125 50C125 50 120 55 100 55L35 55C20 55 10 52 10 47Z" fill="white"/>
+    <!-- Tail -->
+    <path d="M15 47L15 28L30 42L30 47Z" fill="white"/>
+    <!-- Top wing -->
+    <path d="M45 45L75 15L85 15L62 45Z" fill="white"/>
+    <!-- Bottom wing -->
+    <path d="M45 55L75 85L85 85L62 55Z" fill="white"/>
+    <!-- Engine accents -->
+    <circle cx="58" cy="28" r="5" fill="#60a5fa"/>
+    <circle cx="58" cy="72" r="5" fill="#60a5fa"/>
+  </g>
+</svg>
